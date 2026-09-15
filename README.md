@@ -2,9 +2,11 @@
 
 > Business-analysis workflow using Google Sheets, BigQuery, and Tableau
 
+**Recruiter quick view:** [Run the quality checks](sql/01_quality_checks.sql) · [Review the KPI analysis](sql/02_priority_analysis.sql) · [Read the methodology](docs/methodology.md) · [Review the dashboard specification](tableau/README.md)
+
 ## Executive summary
 
-Analyzed **1,000 synthetic customer-support tickets** to design a clearer triage workflow. The dataset contained **247 Urgent tickets (24.7%)** and **259 High-priority tickets**, indicating that nearly half of the queue required elevated handling.
+Analyzed **1,000 synthetic customer-support tickets** to design a clearer triage workflow. The dataset contained **247 Urgent tickets (24.7%)** and **259 High-priority tickets**, meaning **506 cases (50.6%)** required elevated handling.
 
 **Recommendation:** use immediate escalation for Urgent tickets, accelerated routing for High-priority tickets, and standard or self-service queues for lower-priority requests.
 
